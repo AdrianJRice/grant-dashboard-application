@@ -21,8 +21,8 @@ COLUMN_MAP: dict[str, str] = {
     "T6": "Flow_temp",  # check: is T6 the flow temperature?
     "T7": "Return_temp",  # check: is T7 the return temperature?
     "PCB_NTC": "PCB_temp",
-    "Flow_1": "Flow_1",
-    "Flow_2": "Flow_2",
+    "EXP_OUT_PRESSURE": "EXP_OUT_PRESSURE",
+    "EXP_IN_PRESSURE": "EXP_IN_PRESSURE",
     "Output_Flag_1": "Output_Flag_1",
     "Output_Flag_2": "Output_Flag_2",
     "Output_Flag_3": "Output_Flag_3",
@@ -38,9 +38,6 @@ COLUMN_MAP: dict[str, str] = {
     "Subcool": "Subcool",
     "Pump_Speed_Target": "Pump_Speed_Target",
     "System_Flow_Rate": "System_Flow_Rate",
-    "State_Changes_Per_6s": "State_Chnages_Per_6s",
-    "Flow_Rate_L_Per_Min_Times_10": "Flow_Rate_L_Per_Min_Times_10",
-    "Sika_Flow_Rate": "Sika_Flow_Rate",
     "Evaporation_Temperature": "Evaporation_Temperature",
     "Condensing_Temperature": "Condensing_Temperature",
     "System_Flow_Temperature": "System_Flow_Temperature",
